@@ -44,6 +44,15 @@ searches run low.
   asks before searching when you're low and stops before you go over.
 - **Demo mode.** Try the whole interface with invented fares, no API key needed.
 
+### Deep search results
+
+The same Nashville search with **Deep search** turned on: 46 areas instead of 9 regions, and
+**205 cities instead of 83**. The extra cities include Alaska, Iceland, the Nordic
+countries, India, and Australia and New Zealand beyond Sydney and Auckland. (Demo data: fares are
+invented.)
+
+![Deep search from Nashville: 46 of 46 areas loaded, 205 cities (demo data)](docs/screenshots/12-deep-delta.png)
+
 ## Quick start
 
 ### 1. Install the tools

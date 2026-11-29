@@ -114,6 +114,16 @@ Each area is **1 search**, on top of the region itself. A region you already sea
 stays cached, so turning on Deep search later costs only the extra areas. The Search button
 shows the total before you commit. Any search over 10 searches asks you to confirm first.
 
+Here is what Deep search adds. With the same Nashville search on the Delta network, a standard
+search finds **83 cities** (see the [world map in section 4](#4-search-and-read-the-map)). Deep
+search finds **205**. The new dots fill in Alaska, Iceland and the Nordic countries,
+smaller cities in India, and Australia and New Zealand well beyond Sydney and Auckland.
+
+![Deep search on the Delta network: 46 of 46 areas, 205 cities (demo data)](screenshots/12-deep-delta.png)
+
+Switch **Airlines** to **SkyTeam (all partners)** as well, and the same deep search reaches
+**211 cities**:
+
 ![Deep search on the SkyTeam network: 46 areas, 211 cities (demo data)](screenshots/11-deep-skyteam.png)
 
 > **Tip:** Deep search is most useful one region at a time. A deep search of Europe is 7
